@@ -1,0 +1,16 @@
+Perth went from the cheapest capital to 4th in four years. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Derived from the Australian Bureau of Statistics, Residential Dwellings: unstratified medians and transfer counts by
+  dwelling type, GCCSA and rest of state (RES_DWELL), Creative Commons Attribution 4.0 International. The derived
+  tables are shared under the same licence (LICENSE-DATA). Please credit: "Source: ABS, Residential Dwellings
+  (CC BY 4.0); tables by Plotlay (getplotlay.com)". Downloaded 2 December 2026.
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0 International. Keep this credit with them: "Plotlay (getplotlay.com). Data: ABS,
+  Residential Dwellings, CC BY 4.0." The map's base map: OpenStreetMap contributors (ODbL), tiles Protomaps.
+
+CODE (scripts/)
+  MIT licence (LICENSE).
+
+This is independent work using open data, not endorsed by the ABS.

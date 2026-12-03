@@ -1,0 +1,409 @@
+{
+ "source": "ABS, Residential Dwellings: unstratified medians and transfer counts by dwelling type, GCCSA and rest of state (RES_DWELL), CC BY 4.0",
+ "first_quarter": "2002-Q1",
+ "last_quarter": "2026-Q3",
+ "last_quarter_status": "p",
+ "september": {
+  "Sydney": {
+   "rank": 1,
+   "value": 1400000,
+   "sentences": [
+    "Sydney ranked 1st of 8 in Sep 2026.",
+    "It has held 1st at every step since Sep 2002."
+   ],
+   "callout": {
+    "head": "1st",
+    "text": "It has held 1st at every step since Sep 2002."
+   },
+   "record": null,
+   "highestSince": null,
+   "wasLower": null,
+   "wasHigher": null,
+   "rank2022": 1,
+   "median2022": 1300000
+  },
+  "Brisbane": {
+   "rank": 2,
+   "value": 1075000,
+   "sentences": [
+    "Brisbane ranked 2nd of 8 in Sep 2026.",
+    "Its highest rank since the series starts in Sep 2002.",
+    "It was 5th as recently as Sep 2021.",
+    "Up 1 from 3rd in Sep 2025, passing Canberra.",
+    "Since Sep 2002 (4th) it has passed Canberra and Melbourne."
+   ],
+   "callout": {
+    "head": "2nd",
+    "text": "Its highest rank since the series starts in Sep 2002. It was 5th as recently as Sep 2021."
+   },
+   "record": "highest",
+   "highestSince": null,
+   "wasLower": {
+    "rank": 5,
+    "at": "Sep 2021"
+   },
+   "wasHigher": null,
+   "rank2022": 4,
+   "median2022": 750000
+  },
+  "Canberra": {
+   "rank": 3,
+   "value": 990000,
+   "sentences": [
+    "Canberra ranked 3rd of 8 in Sep 2026.",
+    "Its lowest rank since Sep 2019.",
+    "Down 1 from 2nd in Sep 2025, passed by Brisbane.",
+    "Since Sep 2002 (2nd) it has been passed by Brisbane."
+   ],
+   "callout": {
+    "head": "3rd",
+    "text": "Its lowest rank since Sep 2019. Down 1 from 2nd in Sep 2025, passed by Brisbane."
+   },
+   "record": null,
+   "highestSince": "Sep 2025",
+   "wasLower": null,
+   "wasHigher": null,
+   "rank2022": 2,
+   "median2022": 1000000
+  },
+  "Perth": {
+   "rank": 4,
+   "value": 938000,
+   "sentences": [
+    "Perth ranked 4th of 8 in Sep 2026.",
+    "Its highest rank since Sep 2014.",
+    "It was 8th as recently as Sep 2022.",
+    "Up 1 from 5th in Sep 2025, passing Adelaide.",
+    "Since Sep 2002 (5th) it has passed Melbourne."
+   ],
+   "callout": {
+    "head": "4th",
+    "text": "Its highest rank since Sep 2014. It was 8th as recently as Sep 2022."
+   },
+   "record": null,
+   "highestSince": "Sep 2014",
+   "wasLower": {
+    "rank": 8,
+    "at": "Sep 2022"
+   },
+   "wasHigher": null,
+   "rank2022": 8,
+   "median2022": 555000
+  },
+  "Adelaide": {
+   "rank": 5,
+   "value": 930000,
+   "sentences": [
+    "Adelaide ranked 5th of 8 in Sep 2026.",
+    "Its lowest rank since Sep 2024.",
+    "Down 1 from 4th in Sep 2025, passed by Perth.",
+    "Since Sep 2002 (7th) it has passed Darwin and Melbourne."
+   ],
+   "callout": {
+    "head": "5th",
+    "text": "Its lowest rank since Sep 2024. Down 1 from 4th in Sep 2025, passed by Perth."
+   },
+   "record": null,
+   "highestSince": "Sep 2025",
+   "wasLower": null,
+   "wasHigher": null,
+   "rank2022": 6,
+   "median2022": 654000
+  },
+  "Melbourne": {
+   "rank": 6,
+   "value": 807500,
+   "sentences": [
+    "Melbourne ranked 6th of 8 in Sep 2026.",
+    "Its equal-lowest rank since the series starts in Sep 2002.",
+    "It has held 6th since Sep 2025.",
+    "It was 3rd as recently as Sep 2023.",
+    "Since Sep 2002 (3rd) it has been passed by Adelaide, Brisbane and Perth."
+   ],
+   "callout": {
+    "head": "6th",
+    "text": "Its equal-lowest rank since the series starts in Sep 2002. It has held 6th since Sep 2025."
+   },
+   "record": "equal-lowest",
+   "highestSince": "Sep 2024",
+   "wasLower": null,
+   "wasHigher": {
+    "rank": 3,
+    "at": "Sep 2023"
+   },
+   "rank2022": 3,
+   "median2022": 850000
+  },
+  "Darwin": {
+   "rank": 7,
+   "value": 760000,
+   "sentences": [
+    "Darwin ranked 7th of 8 in Sep 2026.",
+    "Its highest rank since Sep 2022.",
+    "Up 1 from 8th in Sep 2025, passing Hobart.",
+    "Since Sep 2002 (6th) it has been passed by Adelaide."
+   ],
+   "callout": {
+    "head": "7th",
+    "text": "Its highest rank since Sep 2022. Up 1 from 8th in Sep 2025, passing Hobart."
+   },
+   "record": null,
+   "highestSince": "Sep 2022",
+   "wasLower": null,
+   "wasHigher": null,
+   "rank2022": 7,
+   "median2022": 560000
+  },
+  "Hobart": {
+   "rank": 8,
+   "value": 740000,
+   "sentences": [
+    "Hobart ranked 8th of 8 in Sep 2026.",
+    "Its equal-lowest rank since the series starts in Sep 2002.",
+    "It was 4th as recently as Sep 2021.",
+    "Down 1 from 7th in Sep 2025, passed by Darwin."
+   ],
+   "callout": {
+    "head": "8th",
+    "text": "Its equal-lowest rank since the series starts in Sep 2002. It was 4th as recently as Sep 2021."
+   },
+   "record": "equal-lowest",
+   "highestSince": "Sep 2025",
+   "wasLower": null,
+   "wasHigher": {
+    "rank": 4,
+    "at": "Sep 2021"
+   },
+   "rank2022": 5,
+   "median2022": 720000
+  }
+ },
+ "quarterly": {
+  "Sydney": {
+   "rank": 1,
+   "sentences": [
+    "Sydney ranked 1st of 8 in Sep 2026.",
+    "Its equal-highest rank since the series starts in Mar 2002.",
+    "It has held 1st since Jun 2009."
+   ],
+   "best": {
+    "rank": 1,
+    "first": "Mar 2002",
+    "last": "Sep 2026",
+    "times": 98
+   },
+   "worst": {
+    "rank": 3,
+    "first": "Mar 2009",
+    "last": "Mar 2009",
+    "times": 1
+   }
+  },
+  "Brisbane": {
+   "rank": 2,
+   "sentences": [
+    "Brisbane ranked 2nd of 8 in Sep 2026.",
+    "Its highest rank since the series starts in Mar 2002.",
+    "It has held 2nd since Dec 2025.",
+    "It was 5th as recently as Dec 2021.",
+    "Since Mar 2002 (6th) it has passed Canberra, Darwin, Melbourne and Perth."
+   ],
+   "best": {
+    "rank": 2,
+    "first": "Dec 2025",
+    "last": "Sep 2026",
+    "times": 4
+   },
+   "worst": {
+    "rank": 6,
+    "first": "Mar 2002",
+    "last": "Dec 2016",
+    "times": 35
+   }
+  },
+  "Canberra": {
+   "rank": 3,
+   "sentences": [
+    "Canberra ranked 3rd of 8 in Sep 2026.",
+    "It has held 3rd since Dec 2025.",
+    "Since Mar 2002 (2nd) it has been passed by Brisbane."
+   ],
+   "best": {
+    "rank": 1,
+    "first": "Mar 2009",
+    "last": "Mar 2009",
+    "times": 1
+   },
+   "worst": {
+    "rank": 5,
+    "first": "Jun 2012",
+    "last": "Dec 2013",
+    "times": 3
+   }
+  },
+  "Perth": {
+   "rank": 4,
+   "sentences": [
+    "Perth ranked 4th of 8 in Sep 2026.",
+    "It has held 4th since Dec 2025.",
+    "It was 8th as recently as Dec 2022.",
+    "Since Mar 2002 (4th) it has passed Melbourne and been passed by Brisbane."
+   ],
+   "best": {
+    "rank": 2,
+    "first": "Jun 2006",
+    "last": "Mar 2008",
+    "times": 8
+   },
+   "worst": {
+    "rank": 8,
+    "first": "Sep 2020",
+    "last": "Dec 2022",
+    "times": 8
+   }
+  },
+  "Adelaide": {
+   "rank": 5,
+   "sentences": [
+    "Adelaide ranked 5th of 8 in Sep 2026.",
+    "It has held 5th since Dec 2025.",
+    "It was 8th as recently as Mar 2021.",
+    "Since Mar 2002 (7th) it has passed Darwin and Melbourne."
+   ],
+   "best": {
+    "rank": 4,
+    "first": "Dec 2024",
+    "last": "Sep 2025",
+    "times": 4
+   },
+   "worst": {
+    "rank": 8,
+    "first": "Sep 2019",
+    "last": "Mar 2021",
+    "times": 3
+   }
+  },
+  "Melbourne": {
+   "rank": 6,
+   "sentences": [
+    "Melbourne ranked 6th of 8 in Sep 2026.",
+    "Its equal-lowest rank since the series starts in Mar 2002.",
+    "It has held 6th since Jun 2025.",
+    "It was 2nd as recently as Jun 2020.",
+    "Since Mar 2002 (3rd) it has been passed by Adelaide, Brisbane and Perth."
+   ],
+   "best": {
+    "rank": 2,
+    "first": "Jun 2002",
+    "last": "Jun 2020",
+    "times": 14
+   },
+   "worst": {
+    "rank": 6,
+    "first": "Mar 2007",
+    "last": "Sep 2026",
+    "times": 17
+   }
+  },
+  "Darwin": {
+   "rank": 7,
+   "sentences": [
+    "Darwin ranked 7th of 8 in Sep 2026.",
+    "Its highest rank since Mar 2026.",
+    "Up 1 from 8th in Jun 2026, passing Hobart.",
+    "Since Mar 2002 (4th) it has been passed by Adelaide and Brisbane."
+   ],
+   "best": {
+    "rank": 2,
+    "first": "Mar 2009",
+    "last": "Jun 2015",
+    "times": 22
+   },
+   "worst": {
+    "rank": 8,
+    "first": "Jun 2019",
+    "last": "Jun 2026",
+    "times": 17
+   }
+  },
+  "Hobart": {
+   "rank": 8,
+   "sentences": [
+    "Hobart ranked 8th of 8 in Sep 2026.",
+    "Its equal-lowest rank since the series starts in Mar 2002.",
+    "It was 4th as recently as Mar 2022.",
+    "Down 1 from 7th in Jun 2026, passed by Darwin."
+   ],
+   "best": {
+    "rank": 4,
+    "first": "Mar 2021",
+    "last": "Mar 2022",
+    "times": 5
+   },
+   "worst": {
+    "rank": 8,
+    "first": "Mar 2002",
+    "last": "Sep 2026",
+    "times": 70
+   }
+  }
+ },
+ "growth_sep2022_sep2026_pct": {
+  "Adelaide": 42.2,
+  "Brisbane": 43.3,
+  "Canberra": -1,
+  "Darwin": 35.7,
+  "Hobart": 2.8,
+  "Melbourne": -5,
+  "Perth": 69,
+  "Sydney": 7.7
+ },
+ "perth_quarters_8th": [
+  "2020-Q3",
+  "2021-Q2",
+  "2021-Q3",
+  "2021-Q4",
+  "2022-Q1",
+  "2022-Q2",
+  "2022-Q3",
+  "2022-Q4"
+ ],
+ "sydney_first_every_quarter": false,
+ "brisbane_ranks_sep": [
+  4,
+  4,
+  3,
+  5,
+  6,
+  5,
+  5,
+  5,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  4,
+  4,
+  4,
+  4,
+  5,
+  4,
+  4,
+  3,
+  3,
+  2
+ ],
+ "transfers_latest": {
+  "Adelaide": 3936,
+  "Brisbane": 6110,
+  "Canberra": 900,
+  "Darwin": 352,
+  "Hobart": 457,
+  "Melbourne": 11407,
+  "Perth": 4827,
+  "Sydney": 8163
+ }
+}
